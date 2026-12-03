@@ -75,11 +75,11 @@
       "id": "snow",
       "display_name": "ServiceNow",
       "description": "Sync {product} device inventory to the ServiceNow CMDB via the Table API, raise/resolve incidents from {product} alerts, open incidents for detected config changes, and push ServiceNow Change Request commands to {product}-managed devices.",
-      "latest_version": "0.16.34",
+      "latest_version": "0.16.35",
       "plugin_api_version": 2,
       "min_app_version": "0.42.50",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/snow-0.16.34.zip",
-      "signature": "3e08c0148e3734aacaa701c1ebb0bd537c998d306d633143cff40322823bd16ca1f64f1a80e08dcb43a0817fd1f9bc869ccf91c3e44e2a44e581d2bf3b713007"
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/snow-0.16.35.zip",
+      "signature": "fe89fc8448c7e7875554362aa0feb8761cb7f9bc3692223221e0fe31e19cc8a9c90f4833330c412e9109e2c8bca69f0c6257f85e53e13e4042129e7f733fd20d"
     }
   ]
 }
