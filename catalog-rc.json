@@ -5,81 +5,81 @@
       "id": "aws_sns",
       "display_name": "AWS SNS",
       "description": "Publish {product} alerts and configuration changes to an Amazon SNS topic, for SMS, email and other subscribers.",
-      "latest_version": "0.3.1",
+      "latest_version": "0.3.2",
       "plugin_api_version": 2,
-      "min_app_version": "0.42.32",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/aws_sns-0.3.1.zip",
-      "signature": "7e2fd776bb13e79e22e4eaebeb1b7b73efe5095576f75443623a167baa8d93413190e17f26c5907bcdeb9b90a30346377882e6927db607eb6a8935ded07e5308"
+      "min_app_version": "0.42.50",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/aws_sns-0.3.2.zip",
+      "signature": "1f2dd51ca5c166f87c1cd448bb5fd83021e4d535618c6f5a7e6d5789008c8835acdf154f893a871f26291186a49dcaa07e4ec39a354ee752160c422a72ccfb08"
     },
     {
       "id": "cve_feed",
       "display_name": "CVE Feed",
       "description": "Match LogicVein devices to cvefeed.io products and report the CVEs that apply to each, using NVD's data and the vendors' own advisories.",
-      "latest_version": "0.3.11",
+      "latest_version": "0.3.12",
       "plugin_api_version": 2,
-      "min_app_version": "0.42.21",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/cve_feed-0.3.11.zip",
-      "signature": "7e4b997ba6f15e68a248972ee7b94dfc1e3d431c57fb3854c65f6dcec0ea2781e6366a208703165e879ff82c1c4933f3d6bcb3195650caf17c7a9d1dab2ec808"
+      "min_app_version": "0.42.50",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/cve_feed-0.3.12.zip",
+      "signature": "b2ef6ba93fcbe1f98828267713b153d0fba490844a4fd8d737559c9a2c3313ad4cac2c1d70d6c19e74be29b5105a2ee7cb79190eac33f94af5efa8d78fd5710a"
     },
     {
       "id": "efficientip",
       "display_name": "EfficientIP",
       "description": "Sync {product} device inventory into EfficientIP SOLIDserver IPAM via the REST API.",
-      "latest_version": "0.18.16",
+      "latest_version": "0.18.17",
       "plugin_api_version": 2,
-      "min_app_version": "0.42.14",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/efficientip-0.18.16.zip",
-      "signature": "147c172426b1865c0ccc764f3b525261ebaec4469f8c73c57be585b056102cd88ce31b2ee1cb535d59d4f592ea8a168d57ac61ddd1661d5f67d7aba065723b05"
+      "min_app_version": "0.42.50",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/efficientip-0.18.17.zip",
+      "signature": "ac305601c790ca41c8cdd34a7d7fd88cd0b05d3eedfaf610e105841ee5da722b69147631a1647bbadacf68170c48ea9ceb54387339474a1d5edc559c574a3c0f"
     },
     {
       "id": "infoblox",
       "display_name": "Infoblox",
       "description": "Sync {product} device inventory into Infoblox DDI via WAPI and discovery CSV import.",
-      "latest_version": "0.6.22",
+      "latest_version": "0.6.23",
       "plugin_api_version": 2,
-      "min_app_version": "0.42.11",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/infoblox-0.6.22.zip",
-      "signature": "bf123519c4d59de2369e0bd497c01816b7561b8a07ced2c8a8014912b023d0e8bdd7bb1475048c11b0b560b649b0e2b410424f1cba09bdf3031252a98310a404"
+      "min_app_version": "0.42.50",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/infoblox-0.6.23.zip",
+      "signature": "0186e7f4610d615b6dc9675af3d6aef853a48000c85818f3ecde30a91fb802c2cee61c6ee3dbb11897ed0b7e1100a93bd8b33fb0cce1fc75a1d1954413080f0b"
     },
     {
       "id": "jira",
       "display_name": "Jira",
       "description": "Raise/resolve Jira issues from {product} alerts, open issues for detected config changes, and sync {product} inventory to Jira Assets (Jira Cloud).",
-      "latest_version": "0.6.23",
+      "latest_version": "0.6.24",
       "plugin_api_version": 2,
-      "min_app_version": "0.42.30",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/jira-0.6.23.zip",
-      "signature": "ccfa057f88ff19b12c038f577f4e503df86ece2d59e8d38a618fb26e05ec8f8e8b9d57e9c6f89daf2a23a3a09c352c24b0e76304513fb6030e278fd317c88d0c"
+      "min_app_version": "0.42.50",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/jira-0.6.24.zip",
+      "signature": "61b52e7d0626076e01cf113ecc68c0e07e333487c5ef51c47c6b9b111554b59dc433c2bed8513d9dafd56b9cfac546c0282b557489527fbfc1b3e2ec04931a08"
     },
     {
       "id": "netbox",
       "display_name": "NetBox",
       "description": "Sync {product} device inventory to NetBox DCIM and IPAM via the NetBox REST API.",
-      "latest_version": "0.8.43",
+      "latest_version": "0.8.44",
       "plugin_api_version": 2,
-      "min_app_version": "0.42.14",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/netbox-0.8.43.zip",
-      "signature": "7a093515bbaefa0f3bd294b9bad67c8ac515fbffd2520d7eb734cf04fb22321c2723f282d2543ccb275c377329ec56e3d18ac1da6ddd28a803668a95c1e4b80b"
+      "min_app_version": "0.42.50",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/netbox-0.8.44.zip",
+      "signature": "e8e417350161e8a3b7d4626e3630d56a3774f687691d95f396408dcc68b33e494f9c42f0963cfa1366afe3f2db7b6b56eb1bcf75e73bc6d54576551bd9875800"
     },
     {
       "id": "phpipam",
       "display_name": "phpIPAM",
       "description": "Sync {product} device management IPs into phpIPAM addresses via the REST API.",
-      "latest_version": "0.3.7",
+      "latest_version": "0.3.8",
       "plugin_api_version": 2,
-      "min_app_version": "0.42.14",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/phpipam-0.3.7.zip",
-      "signature": "119cdfb607ab255c257d0abc84771fc2b0463680fa9aa9a875f275249fea54ceceeb9dcbe2ece5680fd3f4f02a20b61cf8dd4198fd5d6ac311382385eaa11201"
+      "min_app_version": "0.42.50",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/phpipam-0.3.8.zip",
+      "signature": "94485721f77ebce51898334535778e371afef7faff26ab396c39d08c6985537afc70df8122fe081fd8534ab7ccea6a9b4c203b603665ff3f1d6b2ee4422d0f05"
     },
     {
       "id": "snow",
       "display_name": "ServiceNow",
       "description": "Sync {product} device inventory to the ServiceNow CMDB via the Table API, raise/resolve incidents from {product} alerts, open incidents for detected config changes, and push ServiceNow Change Request commands to {product}-managed devices.",
-      "latest_version": "0.16.33",
+      "latest_version": "0.16.34",
       "plugin_api_version": 2,
-      "min_app_version": "0.42.49",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/snow-0.16.33.zip",
-      "signature": "c2223813509fd63e752cdbf8f09dbd5caad9087a90891a47db3ed164af2640360c2e3d61c03267c72542cc6eb224a8d75feb47d0430241f2a481d7f6116db804"
+      "min_app_version": "0.42.50",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/snow-0.16.34.zip",
+      "signature": "3e08c0148e3734aacaa701c1ebb0bd537c998d306d633143cff40322823bd16ca1f64f1a80e08dcb43a0817fd1f9bc869ccf91c3e44e2a44e581d2bf3b713007"
     }
   ]
 }
