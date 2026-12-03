@@ -32,6 +32,16 @@
       "signature": "ac305601c790ca41c8cdd34a7d7fd88cd0b05d3eedfaf610e105841ee5da722b69147631a1647bbadacf68170c48ea9ceb54387339474a1d5edc559c574a3c0f"
     },
     {
+      "id": "file_export",
+      "display_name": "File Export",
+      "description": "Write the LogicVein inventory (devices and, optionally, their interfaces) to a JSON, YAML or CSV file on the Sync Manager host, on demand or on a schedule.",
+      "latest_version": "0.1.0",
+      "plugin_api_version": 2,
+      "min_app_version": "0.42.51",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/file_export-0.1.0.zip",
+      "signature": "241dcfee5a7057f1baf1a36e0f7d24ab43774539acf218c853405b7b5e03e0614d56f30b14ab3f3dd55b87d9e332ea5487e738ae1a4a784a362234df63027501"
+    },
+    {
       "id": "infoblox",
       "display_name": "Infoblox",
       "description": "Sync {product} device inventory into Infoblox DDI via WAPI and discovery CSV import.",
