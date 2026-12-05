@@ -5,11 +5,11 @@
       "id": "aws_sns",
       "display_name": "AWS SNS",
       "description": "Publish {product} alerts and configuration changes to an Amazon SNS topic, for SMS, email and other subscribers.",
-      "latest_version": "0.3.4",
+      "latest_version": "0.3.5",
       "plugin_api_version": 2,
       "min_app_version": "0.42.50",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/aws_sns-0.3.4.zip",
-      "signature": "65952f88f0bc114eb8b889d465042cc3efff8fb29024e548ff1457aed1994487bf5c9d7bef63775e1f93d1e527136b2e9ebd21766da889fe983de75018a3e70e"
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/aws_sns-0.3.5.zip",
+      "signature": "17c38022e9211261e995a8a48aad6a8f7fae4a2c5b6120813762e1488185e9b763227162843a89b3c9420664a2dc409ccc7bb19fae4ba6902429d81e23fb7506"
     },
     {
       "id": "cve_feed",
@@ -75,11 +75,11 @@
       "id": "phpipam",
       "display_name": "phpIPAM",
       "description": "Sync {product} device management IPs into phpIPAM addresses via the REST API.",
-      "latest_version": "0.3.11",
+      "latest_version": "0.3.12",
       "plugin_api_version": 2,
       "min_app_version": "0.42.50",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/phpipam-0.3.11.zip",
-      "signature": "84b951d51e1ebde60f04fc2c15e0347f818ad119b67db67de21b81e3318cbe02de0cdd99491f60621b3e75173085d92c8a58e038190878616dbfd22f8892c80b"
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/phpipam-0.3.12.zip",
+      "signature": "9e5f50e3ef5e06101dc4a15ade46b0d4544c56f2b15f6ecde5abe7d7e2f4e58ed81df2cc856f1d855ccfdf80089aeb4ae4fee7fd5a904c0fb6c0c13c7c220a0f"
     },
     {
       "id": "snow",
