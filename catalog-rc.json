@@ -35,11 +35,11 @@
       "id": "file_export",
       "display_name": "File Export",
       "description": "Write the LogicVein inventory (devices and, optionally, their interfaces) to JSON, YAML or CSV files (one or more formats) on the Sync Manager host, on demand or on a schedule.",
-      "latest_version": "0.3.0",
+      "latest_version": "0.3.1",
       "plugin_api_version": 2,
       "min_app_version": "0.42.67",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/file_export-0.3.0.zip",
-      "signature": "a174a12cb79eca03003d3c4af8ee30fc44377034c300eaf085ee4b0efc7a55253a5da6c47f83e36662308431581ed7d42cf8c57d7736c687ac605a269b0e9b0f"
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/file_export-0.3.1.zip",
+      "signature": "d066f9ba96182aa1377db9baef33f4b6ed1e19e263448b8bb03298bec257918222140ec12500d693b1544a0347c4b014e0aaa1036363cd4aa50e57822a08f30f"
     },
     {
       "id": "infoblox",
