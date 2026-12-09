@@ -5,21 +5,21 @@
       "id": "aws_sns",
       "display_name": "AWS SNS",
       "description": "Publish {product} alerts and configuration changes to an Amazon SNS topic, for SMS, email and other subscribers.",
-      "latest_version": "0.3.5",
+      "latest_version": "0.3.6",
       "plugin_api_version": 2,
-      "min_app_version": "0.42.50",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/aws_sns-0.3.5.zip",
-      "signature": "17c38022e9211261e995a8a48aad6a8f7fae4a2c5b6120813762e1488185e9b763227162843a89b3c9420664a2dc409ccc7bb19fae4ba6902429d81e23fb7506"
+      "min_app_version": "0.42.77",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/aws_sns-0.3.6.zip",
+      "signature": "6b4babe3082e83aa2aa25444bdc79e3a3c6039c83d28a4d3fb71450e4d0eb44909f2fda0459b63db1da49c6f69ff51f1a22dbe2f508cfdafa2f0100a4da6c703"
     },
     {
       "id": "cve_feed",
       "display_name": "CVE Feed",
       "description": "Match LogicVein devices to cvefeed.io products and report the CVEs that apply to each, using NVD's data and the vendors' own advisories.",
-      "latest_version": "0.3.14",
+      "latest_version": "0.3.15",
       "plugin_api_version": 2,
-      "min_app_version": "0.42.50",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/cve_feed-0.3.14.zip",
-      "signature": "2bb1ea72d32798d9f102c4c7b13e26008d573377956406e84cc72d641d8cfd259e96b932d594292fb0eabd3085adf01b9af486c98b13fe92b334488af51c4400"
+      "min_app_version": "0.42.77",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/cve_feed-0.3.15.zip",
+      "signature": "b82a52400e927cb1d01d86932d65d292c82c76cab27d553f8456c1743286f3502b4b4e1bb5a6fc8b940565f897165721783b690b7e8e877fc551da7a6074390d"
     },
     {
       "id": "efficientip",
@@ -35,11 +35,11 @@
       "id": "file_export",
       "display_name": "File Export",
       "description": "Write the LogicVein inventory (devices and, optionally, their interfaces) to JSON, YAML or CSV files (one or more formats) on the Sync Manager host, on demand or on a schedule.",
-      "latest_version": "0.3.1",
+      "latest_version": "0.3.2",
       "plugin_api_version": 2,
-      "min_app_version": "0.42.67",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/file_export-0.3.1.zip",
-      "signature": "d066f9ba96182aa1377db9baef33f4b6ed1e19e263448b8bb03298bec257918222140ec12500d693b1544a0347c4b014e0aaa1036363cd4aa50e57822a08f30f"
+      "min_app_version": "0.42.77",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/file_export-0.3.2.zip",
+      "signature": "d223cef5c7df2751da0bf4b9e5ed95d277634c3c71e88f7cbaf2ac64046cb183d6640ffe368319428b9abe9a0e2ac896ee2d0492b2f79d9c7127ddf9a9ed3d03"
     },
     {
       "id": "infoblox",
